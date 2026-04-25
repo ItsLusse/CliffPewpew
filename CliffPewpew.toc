@@ -1,4 +1,4 @@
-## Interface: 11200
+## Interface: 30300
 ## Title: |cffFF7D0ACliff|cff00ff00Pewpew
 ## Author: Cliffholger
 ## Version: 0.1
